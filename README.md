@@ -4,6 +4,8 @@ Buyer discovery, explainable matching and supplier management for **certified di
 
 > Independent prototype with **synthetic data**. The product problem comes from solution-design and architecture work on an RFP response for a supplier-diversity certification and buyer-matching platform; no client code, data, documents or proposal content are included.
 
+![Find suppliers: request, what the AI understood, eligibility rules and ranked matches](docs/images/find-suppliers.jpg)
+
 ## How to read the screen
 
 **Find suppliers** walks through four colour-coded steps, so it's always clear what the AI did and what is fixed logic:
@@ -12,6 +14,10 @@ Buyer discovery, explainable matching and supplier management for **certified di
 2. **What the AI understood** (purple): the criteria read from the sentence. This is the only AI step; check it before trusting the results.
 3. **Who is eligible** (blue, no AI): fixed rules narrow 600 suppliers down, with a reason for every exclusion.
 4. **Ranked matches** (teal, your decision): a visible score formula ranks the rest; you decide who goes on the shortlist. Suppliers that only match on wording are labelled, and a request with no real fit is called out as a sourcing gap.
+
+| No real fit: flagged as a sourcing gap | Quality check before trusting the matcher |
+|---|---|
+| ![Likely sourcing gap with wording-only matches labelled](docs/images/sourcing-gap.jpg) | ![Release gate: precision@5, nDCG@10, hard-rule violations and fair exposure](docs/images/quality-check.jpg) |
 
 ## What it does
 
